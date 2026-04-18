@@ -1,0 +1,34 @@
+###
+GET http://localhost:3001/ecom3user
+
+### 
+POST http://localhost:3001/ecom3user 
+
+###
+GET http://localhost:3001/ecom3user/3 
+
+product route 
+
+###
+GET http://localhost:3001/ecom3product
+
+###
+POST http://localhost:3001/ecom3product
+
+###
+GET http://localhost:3001/ecom3product/2
+
+cart route 
+###
+GET http://localhost:3001/ecom3cart/2
+
+###
+POST http://localhost:3001/ecom3cart/2
+
+
+
+
+
+
+
+
